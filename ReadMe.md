@@ -7,7 +7,12 @@ My solutions to AoC 2026:
 |Day 1 | 2|
 
 
-### Solutions
+## Python
+|Solution | Stars|
+|:--|---:|
+|Day 1 | 2|
+
+### BaseA Solutions
 
 <details>
 <summary> Day 1</summary>
