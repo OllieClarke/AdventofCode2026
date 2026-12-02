@@ -1,0 +1,852 @@
+{
+  "content": {
+    "Nodes": {
+      "Node": [
+        {
+          "@ToolID": "1",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Data": {
+                "r": [
+                  {
+                    "c": [
+                      "gogvbvbrgbbrrovogvgovgoboobbooogrvogoovbgvvrbbgbgoovrbbvgobgrgbgrvorbovvbbbbbvobgrovoggbvogbgvggggorovbggbogovrrrogvbroovgvoobbgbgoobbggvbgoooggooboobgoorrrovobgbrvogvoggrbogrbovboooborvggvovrbobvooobvbgorobrbgvgobbogbbvvbooobooggobggobovoogvogobobbggbbbbobbbvboovrobrrvgovgrggobvvobrbvvvorbobvoboovrgrobvvoobvbrrbobvooobobovobrovobvvrbbbgvbbrvrovbobgrgvovoobrovrboogggvbboobbvgbbobrvvvorgooogbbggbbrggovgbrrvvrboggbbrbrrvovrbggogvvvvooogobovvggvrboggrgbrbogrvggbbbbbrroogobbgbovrbovovbboggboborbvrvrbgoobbbbobrbvvvgvrbvrvrgbvoobvvvvvbgvbbvbobvgbgvoroborrborrbrbgvobgobrborogbovrorgvgobogvrbvgvbbvgbvorogvobbggbrogooboobrgrbovvbbovgbbrrbgogoorrgbvovvogovogvbggggbbbvogobbgoorbvgvbvrvbbrgggbbrgvoovvgobbbvbogbvbovrgooboogvvbrbovoggrbooogrorgogbrgorrrorvovoovovoogrbgbgvbbbvrvgvobbbvrbgobboovrgvbooooovgboorogbbbbrrvgvgovbogroggbooorvvooovbboobrbbvoobrgbobovvvobooboogbrvvbbbrogrbobrggvborbbogboovoovbovrrobgovgbbbbrbvgrroobovbbrrboorvogobvoovrbbobbgbovbogbgovbrobrgooogrgrbrvvvgobbggorggvrobvgbbvvooogoovrbbvoogvooorv",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              "Fields": {
+                "Field": [
+                  {
+                    "@name": "Input"
+                  },
+                  {
+                    "@name": "group"
+                  }
+                ]
+              },
+              "NumRows": {
+                "@value": "1"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.TextInput.TextInput",
+            "Position": {
+              "@x": "-87",
+              "@y": "203.8"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxTextInput"
+          }
+        },
+        {
+          "@ToolID": "2",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "Split to rows",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Field": "Input",
+              "Match": {
+                "Field": "Input_Matched",
+                "ErrorUnmatched": {
+                  "@value": "False"
+                }
+              },
+              "Method": "ParseSimple",
+              "Replace": {
+                "@expression": "",
+                "CopyUnmatched": {
+                  "@value": "True"
+                }
+              },
+              "ParseSimple": {
+                "RootName": "Input",
+                "NumFields": {
+                  "@value": 3
+                },
+                "SplitToRows": {
+                  "@value": "True"
+                },
+                "ErrorHandling": "Warn"
+              },
+              "ParseComplex": {
+                "Field": [
+                  {
+                    "@field": "No Marked Groups Found",
+                    "@type": "No Marked Groups Found"
+                  }
+                ]
+              },
+              "CaseInsensitve": {
+                "@value": "False"
+              },
+              "RegExExpression": {
+                "@value": "."
+              },
+              "OriginalParseComplex": {
+                "Field": []
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.RegEx.RegEx",
+            "Position": {
+              "@x": "29.600000000000023",
+              "@y": "203.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxRegEx"
+          }
+        },
+        {
+          "@ToolID": "3",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Value",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Sort",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "moves",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "Count moves per turn",
+              "DefaultAnnotationText": "If isnull([row-1:input]) then switch([Value],[Value]-1,1,6)\ne..."
+            },
+            "Configuration": {
+              "NumRows": {
+                "@value": "1"
+              },
+              "OtherRows": "NULL",
+              "Expression": "If isnull([row-1:input]) then switch([Value],[Value]-1,1,6)\nelseif [row-1:value]>=[value] THEN 6-([row-1:value]-[value])\nelse [value]-[row-1:value] \nENDIF",
+              "UpdateField": {
+                "@value": "False"
+              },
+              "GroupByFields": {
+                "Field": [
+                  {
+                    "@field": "group"
+                  }
+                ]
+              },
+              "CreateField_Name": "moves",
+              "CreateField_Type": "Integer",
+              "UpdateField_Name": "Input"
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.MultiRowFormula.MultiRowFormula",
+            "Position": {
+              "@x": "232.60000000000002",
+              "@y": "202.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxMultiRowFormula"
+          }
+        },
+        {
+          "@ToolID": "4",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Value",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Sort",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "Give values to letters",
+              "DefaultAnnotationText": "Value = switch([Input],1,'r',1,'o',2,'y',3,'g',4,'b',5,'v',6)\nSort = switch([Val..."
+            },
+            "Configuration": {
+              "FormulaFields": {
+                "FormulaField": [
+                  {
+                    "@size": "8",
+                    "@type": "Int64",
+                    "@field": "Value",
+                    "@value": "",
+                    "@enabled": "True",
+                    "@expanded": "True",
+                    "@expression": "switch([Input],1,'r',1,'o',2,'y',3,'g',4,'b',5,'v',6)"
+                  },
+                  {
+                    "@size": "8",
+                    "@type": "Int64",
+                    "@field": "Sort",
+                    "@value": "",
+                    "@enabled": "True",
+                    "@expanded": "True",
+                    "@expression": "switch([Value],[Value],1,7)"
+                  }
+                ]
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.Formula.Formula",
+            "Position": {
+              "@x": "125.60000000000002",
+              "@y": "202.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxFormula"
+          }
+        },
+        {
+          "@ToolID": "5",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Data": {
+                "r": [
+                  {
+                    "c": [
+                      "obbvb",
+                      "1"
+                    ]
+                  },
+                  {
+                    "c": [
+                      "rybryb",
+                      "2"
+                    ]
+                  },
+                  {
+                    "c": [
+                      "vrvbvg",
+                      "3"
+                    ]
+                  },
+                  {
+                    "c": [
+                      "groovyyoyo",
+                      "4"
+                    ]
+                  },
+                  {
+                    "c": [
+                      "roygbvroygbvroygbv",
+                      "5"
+                    ]
+                  }
+                ]
+              },
+              "Fields": {
+                "Field": [
+                  {
+                    "@name": "Input"
+                  },
+                  {
+                    "@name": "group"
+                  }
+                ]
+              },
+              "NumRows": {
+                "@value": "5"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.TextInput.TextInput",
+            "Position": {
+              "@x": "-83",
+              "@y": "102.4"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxTextInput"
+          }
+        },
+        {
+          "@ToolID": "6",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Ans",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "sum ans",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "SortInfo": {
+                "@locale": "1033"
+              },
+              "SummarizeFields": {
+                "SummarizeField": [
+                  {
+                    "__id": "a4c8d570-ee47-11f1-ab13-d769455e8792",
+                    "@field": "group",
+                    "@action": "GroupBy",
+                    "@rename": "group"
+                  },
+                  {
+                    "__id": "878619b0-ee46-11f1-ab13-d769455e8792",
+                    "@field": "moves",
+                    "@action": "Sum",
+                    "@rename": "Ans"
+                  }
+                ]
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxSpatialPluginsGui.Summarize.Summarize",
+            "Position": {
+              "@x": "328.6",
+              "@y": "202.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxSpatialPluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxSummarize"
+          }
+        },
+        {
+          "@ToolID": "8",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Value",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Sort",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": "group - Ascending\nSort - Descending"
+            },
+            "Configuration": {
+              "SortInfo": {
+                "Field": [
+                  {
+                    "@field": "group",
+                    "@order": "Ascending"
+                  },
+                  {
+                    "@field": "Sort",
+                    "@order": "Descending"
+                  }
+                ],
+                "@locale": "1033"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.Sort.Sort",
+            "Position": {
+              "@x": "224.60000000000002",
+              "@y": "324.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxSort"
+          }
+        },
+        {
+          "@ToolID": "9",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Ans",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "sum ans",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "SortInfo": {
+                "@locale": "1033"
+              },
+              "SummarizeFields": {
+                "SummarizeField": [
+                  {
+                    "__id": "a4c8d570-ee47-11f1-ab13-d769455e8792",
+                    "@field": "group",
+                    "@action": "GroupBy",
+                    "@rename": "group"
+                  },
+                  {
+                    "__id": "878619b0-ee46-11f1-ab13-d769455e8792",
+                    "@field": "moves",
+                    "@action": "Sum",
+                    "@rename": "Ans"
+                  }
+                ]
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxSpatialPluginsGui.Summarize.Summarize",
+            "Position": {
+              "@x": "405.6",
+              "@y": "323.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxSpatialPluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxSummarize"
+          }
+        },
+        {
+          "@ToolID": "10",
+          "Properties": {
+            "MetaInfo": {
+              "RecordInfo": {
+                "Field": [
+                  {
+                    "@name": "Input",
+                    "@type": "V_WString",
+                    "@trifactaType": "String"
+                  },
+                  {
+                    "@name": "group",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Value",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "Sort",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  },
+                  {
+                    "@name": "moves",
+                    "@type": "Int64",
+                    "@trifactaType": "Integer"
+                  }
+                ]
+              },
+              "@connection": "Output"
+            },
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "Count moves per turn",
+              "DefaultAnnotationText": "If isnull([row-1:input]) then switch([Value],[Value]-1,1,6)\ne..."
+            },
+            "Configuration": {
+              "NumRows": {
+                "@value": "1"
+              },
+              "OtherRows": "NULL",
+              "Expression": "If isnull([row-1:input]) then switch([Value],[Value]-1,1,6)\nelseif [row-1:value]>=[value] THEN 6-([row-1:value]-[value])\nelse [value]-[row-1:value] \nENDIF",
+              "UpdateField": {
+                "@value": "False"
+              },
+              "GroupByFields": {
+                "Field": [
+                  {
+                    "@field": "group"
+                  }
+                ]
+              },
+              "CreateField_Name": "moves",
+              "CreateField_Type": "Integer",
+              "UpdateField_Name": "Input"
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxBasePluginsGui.MultiRowFormula.MultiRowFormula",
+            "Position": {
+              "@x": "309.6",
+              "@y": "323.19999999999993"
+            }
+          },
+          "EngineSettings": {
+            "@EngineDll": "AlteryxBasePluginsEngine.dll",
+            "@EngineDllEntryPoint": "AlteryxMultiRowFormula"
+          }
+        }
+      ]
+    },
+    "@yxmdVer": "2021.4",
+    "Properties": {
+      "Events": {
+        "Enabled": {
+          "@value": "True"
+        }
+      },
+      "Memory": {
+        "@default": "True"
+      },
+      "MetaInfo": {
+        "Name": "",
+        "Author": "",
+        "Company": "",
+        "Example": {
+          "File": "",
+          "Description": ""
+        },
+        "ToolInDb": {
+          "@value": "False"
+        },
+        "Copyright": "",
+        "Telemetry": {
+          "OriginWorkflowId": {
+            "@value": "01M8V8TN9PP6D0JWMRHVXYSKVR"
+          },
+          "PreviousWorkflowId": {
+            "@value": ""
+          }
+        },
+        "SearchTags": "",
+        "WorkflowId": {
+          "@value": ""
+        },
+        "Description": "",
+        "ToolVersion": "",
+        "CategoryName": "",
+        "RootToolName": "",
+        "NameIsFileName": {
+          "@value": "True"
+        },
+        "DescriptionLink": {
+          "@actual": "",
+          "@displayed": ""
+        }
+      },
+      "DefaultTZ": {
+        "@value": "Etc/UTC"
+      },
+      "RunWithE2": {
+        "@value": "True"
+      },
+      "TempFiles": {
+        "@default": "True"
+      },
+      "ZoomLevel": {
+        "@value": "0"
+      },
+      "Annotation": {
+        "@on": "True",
+        "@includeToolName": "False"
+      },
+      "LayoutType": "Horizontal",
+      "WorkflowMode": {
+        "@value": "standard"
+      },
+      "CancelOnError": {
+        "@value": "False"
+      },
+      "DisableBrowse": {
+        "@value": "False"
+      },
+      "ConvErrorLimit": {
+        "@value": "10"
+      },
+      "DisableAllOutput": {
+        "@value": "False"
+      },
+      "GlobalRecordLimit": {
+        "@value": "0"
+      },
+      "ConvErrorLimit_Stop": {
+        "@value": "False"
+      },
+      "ShowAllMacroMessages": {
+        "@value": "False"
+      },
+      "CloudDisableAutorename": {
+        "@value": "True"
+      },
+      "ShowConnectionStatusIsOn": {
+        "@value": "True"
+      },
+      "EnablePerformanceProfiling": {
+        "@value": "False"
+      },
+      "ShowConnectionStatusOnlyWhenRunning": {
+        "@value": "True"
+      }
+    },
+    "Connections": {
+      "Connection": [
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "4",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "3",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "Origin": {
+            "@ToolID": "2",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "4",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "3",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "6",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "Origin": {
+            "@ToolID": "4",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "8",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "10",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "9",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "Origin": {
+            "@ToolID": "8",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "10",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "Origin": {
+            "@ToolID": "1",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "2",
+            "@Connection": "Input"
+          }
+        }
+      ]
+    }
+  },
+  "contentChecksum": "15f51cddc3eca33bd1b40a108dfd2fedf87f64b2fc247e2e89e7968e4c30cb96"
+}
