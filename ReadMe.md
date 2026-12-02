@@ -1,17 +1,20 @@
 # AdventofCode2026
+
 My solutions to AoC 2026:
 
 ## Base A
-|Solution | Stars|
-|:--|---:|
-|Day 1 | 2|
-|Day 2 | 2|
 
+| Solution | Stars |
+| :------- | ----: |
+| Day 1    |     2 |
+| Day 2    |     2 |
 
 ## Python
-|Solution | Stars|
-|:--|---:|
-|Day 1 | 2|
+
+| Solution | Stars |
+| :------- | ----: |
+| Day 1    |     2 |
+| Day 2    |     2 |
 
 ### BaseA Solutions
 
