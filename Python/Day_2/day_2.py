@@ -38,7 +38,7 @@ def counter_function(input):
 
 part1 = counter_function(encoded)
 
-print(f'Part 1 answer is: {part1}')  
+print(f'Part 1 answer is: {part1}')
 
 # Part 2
 
@@ -51,6 +51,8 @@ sorted_list = sorted(list_encoded, reverse=True)
 # put 'r' back to 9
 reverted = list(map(lambda x: '0' if x == '6' else x, sorted_list))
 
+# Google did the above in 1 line:
+# reverted = sorted(encoded, key=lambda x: '6' if x == '0' else x, reverse=True)
 
 part2 = counter_function(reverted)
 print(f'Part 2 answer is: {part2}')  
