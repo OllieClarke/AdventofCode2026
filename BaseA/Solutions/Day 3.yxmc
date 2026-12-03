@@ -1,0 +1,1746 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.4" RunE2="T">
+  <Nodes>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1590" y="594" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Data</Name>
+          <Abbrev>d</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="66" y="308" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Iterative</Name>
+          <Abbrev>i</Abbrev>
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="1" />
+              <Fields>
+                <Field name="Start" />
+                <Field name="Col" />
+                <Field name="Row" />
+                <Field name="input" />
+                <Field name="Max_Col" />
+                <Field name="Max_Row" />
+                <Field name="counter" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>0</c>
+                  <c>1</c>
+                  <c>0</c>
+                  <c>#</c>
+                  <c>4</c>
+                  <c>4</c>
+                  <c>,0,</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Start" source="TextInput:" type="Int32" />
+            <Field name="Col" source="TextInput:" type="Int32" />
+            <Field name="Row" source="TextInput:" type="Int32" />
+            <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Max_Col" source="TextInput:" type="Int32" />
+            <Field name="Max_Row" source="TextInput:" type="Int32" />
+            <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="54" y="392" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Data</Name>
+          <Abbrev>d</Abbrev>
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="4" />
+              <Fields>
+                <Field name="Start" />
+                <Field name="Col" />
+                <Field name="Row" />
+                <Field name="input" />
+                <Field name="Max_Col" />
+                <Field name="Max_Row" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>0</c>
+                  <c>1</c>
+                  <c>0</c>
+                  <c>#</c>
+                  <c>4</c>
+                  <c>4</c>
+                </r>
+                <r>
+                  <c>1</c>
+                  <c>4</c>
+                  <c>1</c>
+                  <c>#</c>
+                  <c>4</c>
+                  <c>4</c>
+                </r>
+                <r>
+                  <c>2</c>
+                  <c>0</c>
+                  <c>3</c>
+                  <c>#</c>
+                  <c>4</c>
+                  <c>4</c>
+                </r>
+                <r>
+                  <c>3</c>
+                  <c>3</c>
+                  <c>4</c>
+                  <c>#</c>
+                  <c>4</c>
+                  <c>4</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>data</Name>
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Start" source="TextInput:" type="Int32" />
+            <Field name="Col" source="TextInput:" type="Int32" />
+            <Field name="Row" source="TextInput:" type="Int32" />
+            <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Max_Col" source="TextInput:" type="Int32" />
+            <Field name="Max_Row" source="TextInput:" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1506" y="594" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="TL" source="TextInput:" type="Int32" />
+            <Field name="TL_Col" source="TextInput:" type="Int32" />
+            <Field name="TL_Row" source="TextInput:" type="Int32" />
+            <Field name="Size" source="Formula: (Multiple Sources)" type="Int64" />
+            <Field name="rot" source="GenerateRows" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1494" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>iter</Name>
+          <Abbrev>i</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+        <Position x="414" y="54" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Radio Button (26)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+        <Position x="594" y="54" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Radio Button (27)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="606" y="150" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="37">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="426" y="162" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="221" y="317" width="326" height="230" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 18</Caption>
+          <Style TextColor="#314c4a" FillColor="#95caff" BorderColor="#95caff" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="414" y="366" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Source_Start" selected="False" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="20">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="258" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Error</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Source_Start" selected="False" rename="Source_Start" input="Source_" />
+                    <SelectField field="Source_Col" selected="False" rename="Source_Col" input="Source_" />
+                    <SelectField field="Source_Row" selected="False" rename="Source_Row" input="Source_" />
+                    <SelectField field="Source_input" selected="False" rename="Source_input" input="Source_" />
+                    <SelectField field="Source_Max_Col" selected="False" rename="Source_Max_Col" input="Source_" />
+                    <SelectField field="Source_Max_Row" selected="False" rename="Source_Max_Row" input="Source_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="330" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>!Contains([counter],','+tostring([Start])+',')</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>!Contains([counter],','+tostring([Start])+',')</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="24">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="246" y="474" width="276" height="48" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Remove old rows</Text>
+              <Font name="Segoe UI" size="20.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor r="231" g="206" b="255" />
+              <Shape shape="3" />
+              <Justification Justification="1" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="605" y="533" width="518" height="302" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 21</Caption>
+          <Style TextColor="#314c4a" FillColor="#e7ceff" BorderColor="#e7ceff" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="630" y="606" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Row" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="TR" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="TR_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="TR_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="Right_Start" selected="True" rename="TL" input="Right_" />
+                    <SelectField field="Right_Col" selected="True" rename="TL_Col" input="Right_" />
+                    <SelectField field="Right_Row" selected="True" rename="TL_Row" input="Right_" />
+                    <SelectField field="Right_input" selected="False" rename="Right_input" input="Right_" />
+                    <SelectField field="Right_Max_Col" selected="False" rename="Right_Max_Col" input="Right_" />
+                    <SelectField field="Right_Max_Row" selected="False" rename="Right_Max_Row" input="Right_" />
+                    <SelectField field="Right_counter" selected="False" rename="Right_counter" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="714" y="606" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[TR_Col]-[TL_Col]" field="Size" size="8" type="Int64" enabled="true" />
+                <FormulaField expression="[TL_Row]+[Size]" field="join" size="8" type="Int64" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Size = [TR_Col]-[TL_Col]
+join = [TL_Row]+[Size]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+                <Field name="join" source="Formula: [TL_Row]+[Size]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="822" y="594" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Col" />
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="TR_Col" />
+                <Field field="join" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="BR" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="BR_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="BR_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="Right_join" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+                <Field name="join" source="Formula: [TL_Row]+[Size]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="8">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="930" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Col" />
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="TL_Col" />
+                <Field field="BR_Row" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="BL" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="BL_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="BL_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="BL" source="TextInput:" type="Int32" />
+                <Field name="BL_Col" source="TextInput:" type="Int32" />
+                <Field name="BL_Row" source="TextInput:" type="Int32" />
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="9">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1038" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="TL" selected="True" />
+                <SelectField field="TL_Col" selected="True" />
+                <SelectField field="TL_Row" selected="True" />
+                <SelectField field="TR" selected="False" />
+                <SelectField field="TR_Col" selected="False" />
+                <SelectField field="TR_Row" selected="False" />
+                <SelectField field="BR" selected="False" />
+                <SelectField field="BR_Col" selected="False" />
+                <SelectField field="BR_Row" selected="False" />
+                <SelectField field="Size" selected="True" />
+                <SelectField field="BL" selected="False" />
+                <SelectField field="BL_Col" selected="False" />
+                <SelectField field="BL_Row" selected="False" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: [TR_Col]-[TL_Col]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="10">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="630" y="726" width="468" height="84" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Part 1 - Find the squares from start point</Text>
+              <Font name="Segoe UI" size="20.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor r="231" g="206" b="255" />
+              <Shape shape="3" />
+              <Justification Justification="1" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="36">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="521" y="869" width="805" height="302" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 21</Caption>
+          <Style TextColor="#314c4a" FillColor="#e7ceff" BorderColor="#e7ceff" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="30">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="762" y="942" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Shifted_row" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="TR" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="TR_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="TR_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="Right_Start" selected="True" rename="TL" input="Right_" />
+                    <SelectField field="Right_Col" selected="True" rename="TL_Col" input="Right_" />
+                    <SelectField field="Right_Row" selected="True" rename="TL_Row" input="Right_" />
+                    <SelectField field="Right_input" selected="False" rename="Right_input" input="Right_" />
+                    <SelectField field="Right_Max_Col" selected="False" rename="Right_Max_Col" input="Right_" />
+                    <SelectField field="Right_Max_Row" selected="False" rename="Right_Max_Row" input="Right_" />
+                    <SelectField field="Right_counter" selected="False" rename="Right_counter" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="31">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="858" y="942" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="([TR_Col] - [rot]) -([TL_Col] - [rot])" field="Size" size="8" type="Int64" enabled="true" />
+                <FormulaField expression="[TR_Row]+[Size]" field="NewRow" size="8" type="Int64" enabled="true" />
+                <FormulaField expression="[TR_Col]-[rot]" field="NewCol" size="8" type="Int64" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Size = ([TR_Col] - [rot]) -([TL_Col] - [rot])
+NewRow = [TR_Row]+[Size]
+NewCol = ...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+                <Field name="NewRow" source="Formula: [TR_Row]+[Size]" type="Int64" />
+                <Field name="NewCol" source="Formula: [TR_Col]-[rot]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="32">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="954" y="930" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Col" />
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="NewCol" />
+                <Field field="NewRow" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="BR" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="BR_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="BR_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="Right_NewRow" selected="False" input="Right_" />
+                    <SelectField field="Right_NewCol" selected="False" input="Right_" />
+                    <SelectField field="Right_join" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+                <Field name="NewRow" source="Formula: [TR_Row]+[Size]" type="Int64" />
+                <Field name="NewCol" source="Formula: [TR_Col]-[rot]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="33">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1146" y="918" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Col" />
+                <Field field="Row" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Shifted_col" />
+                <Field field="NewRow" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Start" selected="True" rename="BL" input="Left_" />
+                    <SelectField field="Left_Col" selected="True" rename="BL_Col" input="Left_" />
+                    <SelectField field="Left_Row" selected="True" rename="BL_Row" input="Left_" />
+                    <SelectField field="Left_input" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Col" selected="False" input="Left_" />
+                    <SelectField field="Left_Max_Row" selected="False" input="Left_" />
+                    <SelectField field="Left_counter" selected="False" input="Left_" />
+                    <SelectField field="Right_NewRow" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Left">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Join">
+              <RecordInfo>
+                <Field name="BL" source="TextInput:" type="Int32" />
+                <Field name="BL_Col" source="TextInput:" type="Int32" />
+                <Field name="BL_Row" source="TextInput:" type="Int32" />
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="Right">
+              <RecordInfo>
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+                <Field name="NewRow" source="Formula: [BR_Row]-[rot]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="34">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1242" y="918" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="TL" selected="True" />
+                <SelectField field="TL_Col" selected="True" />
+                <SelectField field="TL_Row" selected="True" />
+                <SelectField field="TR" selected="False" />
+                <SelectField field="TR_Col" selected="False" />
+                <SelectField field="TR_Row" selected="False" />
+                <SelectField field="BR" selected="False" />
+                <SelectField field="BR_Col" selected="False" />
+                <SelectField field="BR_Row" selected="False" />
+                <SelectField field="Size" selected="True" />
+                <SelectField field="BL" selected="False" />
+                <SelectField field="BL_Col" selected="False" />
+                <SelectField field="BL_Row" selected="False" />
+                <SelectField field="rot" selected="True" />
+                <SelectField field="Shifted_col" selected="False" />
+                <SelectField field="Shifted_row" selected="False" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="35">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="666" y="1062" width="468" height="84" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Part 2 - Find the squares from start point</Text>
+              <Font name="Segoe UI" size="20.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor r="231" g="206" b="255" />
+              <Shape shape="3" />
+              <Justification Justification="1" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="29">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.GenerateRows.GenerateRows">
+            <Position x="546" y="954" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <UpdateField value="False" />
+              <UpdateField_Name />
+              <CreateField_Name>rot</CreateField_Name>
+              <CreateField_Type>Int32</CreateField_Type>
+              <CreateField_Size>4</CreateField_Size>
+              <Expression_Init>[Col]</Expression_Init>
+              <Expression_Cond>[rot]&gt;=0</Expression_Cond>
+              <Expression_Loop>[rot] - 1</Expression_Loop>
+              <Expression>[Col][rot]&gt;=0[rot] - 1</Expression>
+              <RecordCount value="2" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>generate possible rotations</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxGenerateRows" />
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="666" y="954" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[Col]-[rot]" field="Shifted_col" size="8" type="Int64" enabled="true" />
+                <FormulaField expression="[Row]+[rot]" field="Shifted_row" size="2" type="Int16" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Shifted_col = [Col]-[rot]
+Shifted_row = [Row]+[rot]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="39">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1050" y="930" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[BR_Row]-[rot]" field="NewRow" size="8" type="Int64" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[NewRow = [BR_Row]-[rot]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="BR" source="TextInput:" type="Int32" />
+                <Field name="BR_Col" source="TextInput:" type="Int32" />
+                <Field name="BR_Row" source="TextInput:" type="Int32" />
+                <Field name="TR" source="TextInput:" type="Int32" />
+                <Field name="TR_Col" source="TextInput:" type="Int32" />
+                <Field name="TR_Row" source="TextInput:" type="Int32" />
+                <Field name="TL" source="TextInput:" type="Int32" />
+                <Field name="TL_Col" source="TextInput:" type="Int32" />
+                <Field name="TL_Row" source="TextInput:" type="Int32" />
+                <Field name="rot" source="GenerateRows" type="Int32" />
+                <Field name="Shifted_col" source="Formula: [Col]-[rot]" type="Int64" />
+                <Field name="Shifted_row" source="Formula: [Row]+[rot]" type="Int16" />
+                <Field name="Size" source="Formula: ([TR_Col] - [rot]) -([TL_Col] - [rot])" type="Int64" />
+                <Field name="NewRow" source="Formula: [BR_Row]-[rot]" type="Int64" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="581" y="257" width="441" height="242" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 15</Caption>
+          <Style TextColor="#314c4a" FillColor="#aeffae" BorderColor="#aeffae" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="12">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="606" y="318" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>[Col]!=[Max_Col] 
+AND [Row]!=[Max_Row]</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Col]!=[Max_Col] 
+AND [Row]!=[Max_Row]</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="13">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+            <Position x="798" y="306" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>First</Mode>
+              <N>1</N>
+              <GroupFields orderChanged="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+        </Node>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="630" y="426" width="276" height="48" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Get next start option</Text>
+              <Font name="Segoe UI" size="20.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor r="231" g="206" b="255" />
+              <Shape shape="3" />
+              <Justification Justification="1" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="23">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="702" y="306" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="Start" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Start - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="25">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="894" y="306" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[counter]+tostring([Start])+','" field="counter" size="2147483647" type="V_String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[counter = [counter]+tostring([Start])+','
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Start" source="TextInput:" type="Int32" />
+                <Field name="Col" source="TextInput:" type="Int32" />
+                <Field name="Row" source="TextInput:" type="Int32" />
+                <Field name="input" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="Max_Col" source="TextInput:" type="Int32" />
+                <Field name="Max_Row" source="TextInput:" type="Int32" />
+                <Field name="counter" size="2147483647" source="Formula: [counter]+tostring([Start])+','" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="20" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="20" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="5" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="26" Connection="Question" />
+      <Destination ToolID="37" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="27" Connection="Question" />
+      <Destination ToolID="28" Connection="Question" />
+    </Connection>
+    <Connection name="#2" Wireless="True">
+      <Origin ToolID="28" Connection="Action" />
+      <Destination ToolID="11" Connection="Action" />
+    </Connection>
+    <Connection name="#2" Wireless="True">
+      <Origin ToolID="37" Connection="Action" />
+      <Destination ToolID="36" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="7" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="8" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Join" />
+      <Destination ToolID="8" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="30" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="30" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="32" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="Output" />
+      <Destination ToolID="32" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="33" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="39" Connection="Output" />
+      <Destination ToolID="33" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="True" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Join" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Join" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="34" Connection="Output" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Join" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="32" Connection="Join" />
+      <Destination ToolID="39" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Join" />
+      <Destination ToolID="34" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="29" Connection="Output" />
+      <Destination ToolID="38" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="True" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="False" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (26)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (27)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day 3</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="67913838-9964-419c-87c6-6ed09493352d" />
+      <Telemetry>
+        <PreviousWorkflowId value="403a39bb-d88f-448a-a672-5b3f6818c98f" />
+        <OriginWorkflowId value="403a39bb-d88f-448a-a672-5b3f6818c98f" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>Dynamic</Type>
+              <Description />
+              <ToolId value="28" />
+              <Expression>{{INPUT}}</Expression>
+              <Destination>11/Disabled/@value</Destination>
+              <Mapping>Enable/Disable Container from Question</Mapping>
+              <Mode>Expression</Mode>
+              <DynamicConfiguration />
+              <DefaultConfiguration value="True" />
+            </Action>
+            <Action>
+              <Type>Dynamic</Type>
+              <Description />
+              <ToolId value="37" />
+              <Expression>{{INPUT}}</Expression>
+              <Destination>36/Disabled/@value</Destination>
+              <Mapping>Enable/Disable Container from Question</Mapping>
+              <Mode>Expression</Mode>
+              <DynamicConfiguration />
+              <DefaultConfiguration value="True" />
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (2)</Name>
+          <ToolId value="2" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (4)</Name>
+              <ToolId value="4" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>data</Name>
+              <ToolId value="1" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description />
+              <Name>Macro Output (14)</Name>
+              <ToolId value="14" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description />
+              <Name>Macro Output (19)</Name>
+              <ToolId value="19" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Part 1</Description>
+              <Name>Radio Button (26)</Name>
+              <ToolId value="26" />
+              <Questions />
+              <Default value="True" />
+              <Collapsable value="False" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Part 2</Description>
+              <Name>Radio Button (27)</Name>
+              <ToolId value="27" />
+              <Questions />
+              <Default value="False" />
+              <Collapsable value="False" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>Iterative</Input>
+        <Output>iter</Output>
+        <IterationLimit value="9999" />
+        <LimitBehavior>Warn</LimitBehavior>
+        <OutputMode>AutoByName</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="19" Selected="True" />
+        <Tool ToolId="4" Selected="True" />
+        <Tool ToolId="1" Selected="True" />
+        <Tool ToolId="14" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
